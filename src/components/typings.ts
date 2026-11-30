@@ -194,6 +194,7 @@ interface MenuData {
     name:string,
     label?:string,
     icon?:React.ReactNode,
+    selectedIcon?:React.ReactNode;
     path?:string,
     layout?:boolean,    
     extra?:React.ReactNode,
