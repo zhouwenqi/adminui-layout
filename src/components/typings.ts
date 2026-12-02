@@ -147,6 +147,8 @@ interface ThemeSkin {
     name:string,
     icon?:string,
     label?:string,
+    description?:string,
+    author?:string,
     skinType:SkinType,
     layoutConfig?:ThemeConfig,
     backgroundColor?:string,
