@@ -151,7 +151,6 @@ interface ThemeSkin {
     author?:string,
     skinType:SkinType,
     layoutConfig?:ThemeConfig,
-    backgroundColor?:string,
     backgroundContent?:React.ReactNode,        
     antdToken?:any,
     logo?:string | React.ReactNode,    
