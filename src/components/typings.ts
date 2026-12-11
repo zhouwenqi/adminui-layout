@@ -180,6 +180,7 @@ interface UserInfo {
     uid:string,
     title:string,
     avatar?:string | React.ReactNode,
+    permissions?:string[]
 }
 
 // brand info
