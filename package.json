@@ -1,6 +1,6 @@
 {
   "name": "@adminui-dev/layout",
-  "version": "1.4.1",
+  "version": "1.4.3",
   "description": "adminui.dev's layout",
   "keywords": [
     "layout",
@@ -44,7 +44,7 @@
     "lint:fix": "eslint \"src/**/*.{ts,tsx}\" --fix",
     "prepublishOnly": "npm run build"
   },
-  "dependencies": {
+  "dependencies": {    
     "tslib": "^2.6.0"
   },
   "devDependencies": {

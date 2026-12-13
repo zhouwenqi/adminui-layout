@@ -92,6 +92,10 @@ type ConfigActionDispatcher = {
     setLayoutConfig:(config:LayoutConfig)=>void,
 }
 
+interface AntdRouterDispatcher {
+  matchMenuData:(path?:string)=>MenuData | undefined
+}
+
 type OutletContainer = {
     title:string
     breadcrumbData:any[]
@@ -292,5 +296,6 @@ export type {
     BreadcrumbIconVisible,
     MenuItemSelectColor,
     ThemeConfig,
-    OutletContainer
+    OutletContainer,
+    AntdRouterDispatcher
 }

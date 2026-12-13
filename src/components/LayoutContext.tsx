@@ -1,5 +1,5 @@
 import { createContext,useContext } from "react";
-import type { LayoutConfig, ConfigActionDispatcher,ConfigStateDispatcher } from "./typings";
+import { type LayoutConfig, type ConfigActionDispatcher,type ConfigStateDispatcher, AntdRouterDispatcher } from "./typings";
 import { DefaultAvater, DefaultBrandLogo } from "./LayoutDefault";
 
 // define config
@@ -46,10 +46,16 @@ const LayoutStateContext = createContext<ConfigStateDispatcher>({
     themeSkinMap:{"system":[],"custom":[]}
 })
 
+const LayoutRouterContext = createContext<AntdRouterDispatcher>({
+    matchMenuData:()=>undefined
+})
+
 export const createConfigActionContext = () => LayoutActionContext
 export const createConfigStateContext = () => LayoutStateContext
+export const createLayoutRouterContext = () => LayoutRouterContext
 export const useConfigState=()=> useContext(LayoutStateContext)
 export const useConfigAction=()=> useContext(LayoutActionContext)
+export const useLayoutRouter=()=>useContext(LayoutRouterContext)
 export const useTheme=()=>{
     const context = useConfigState()
     return context.layoutConfig.theme
