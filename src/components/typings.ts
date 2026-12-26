@@ -26,7 +26,7 @@ type LayoutTheme = 'light' | 'dark'
  * - `'panel'`: Containers feature a default background for their contained controls, and they consistently include margins.
  * @default 'panel'
  */
-type ContainerMode = 'inline' | 'box' | 'panel' 
+type ContainerMode = 'inline' | 'box' | 'panel'
 /**
  * Container stretch  mode
  * - `'inline'`: The container height adapts automatically, and the footer stays positioned right below the content.
@@ -79,7 +79,7 @@ type BreadcrumbIconVisible = "none" | "first" | "all"
 type MenuItemSelectColor = "default" | "primary" | "invert"
 
 type ConfigStateDispatcher = {
-    layoutConfig:LayoutConfig,    
+    layoutConfig:LayoutConfig,
     locale:string,
     originalConfig?:LayoutConfig,
     themeSkin?:ThemeSkin,
@@ -105,10 +105,10 @@ type OutletContainer = {
 
 // layout config
 interface LayoutConfig  {
-    layoutType?:LayoutType,    
+    layoutType?:LayoutType,
     headerHeight?:number,
-    asideWidth?:number, 
-    theme?:Theme,    
+    asideWidth?:number,
+    theme?:Theme,
     locale?:string,
     disabledLocale?:boolean,
     skinName?:string,
@@ -125,7 +125,7 @@ interface LayoutConfig  {
     largeBrand?:boolean,
     splitMenu?:boolean,
     asideMenuInline?:boolean,
-    asideMenuGroup?:boolean, 
+    asideMenuGroup?:boolean,
     hideBorder?:boolean,
     hideTitle?:boolean,
     hideFooter?:boolean,
@@ -152,15 +152,15 @@ interface ThemeSkin {
     icon?:string,
     label?:string,
     author?:string,
-    description?:string, 
-    publishDate?:string,   
+    description?:string,
+    publishDate?:string,
     skinType:SkinType,
     layoutConfig?:ThemeConfig,
-    backgroundContent?:React.ReactNode,        
+    backgroundContent?:React.ReactNode,
     antdToken?:any,
-    logo?:string | React.ReactNode,    
+    logo?:string | React.ReactNode,
     headerStyle?:React.CSSProperties,
-    asideStyle?:React.CSSProperties,    
+    asideStyle?:React.CSSProperties,
 }
 
 // language
@@ -173,7 +173,7 @@ interface Language {
 // locale
 interface LocaleMessageData {
     locale:string,
-    name:string, 
+    name:string,
     flag?:string,
     messages:Record<string,string>
 }
@@ -203,12 +203,13 @@ interface MenuData {
     icon?:React.ReactNode,
     selectedIcon?:React.ReactNode;
     path?:string,
-    layout?:boolean,    
+    layout?:boolean,
     background?:boolean,
+    disabled?:boolean,
     extra?:React.ReactNode,
     originalPath?:string,
     params?:Record<string,string>,
-    children?:MenuData[]   
+    children?:MenuData[]
 }
 interface RootStyles {
     root?:React.CSSProperties,
@@ -228,7 +229,7 @@ interface BaseLayoutProps extends LayoutProps{
  * @remarks It is recommended for use as a top-level layout shell for applications or business routes; avoid deep nesting.
  * @example
  * ```
- * <AntdLayout layoutConfig={layoutConfig} menuData={menuData} />      
+ * <AntdLayout layoutConfig={layoutConfig} menuData={menuData} />
  * ```
  */
 interface RootLayoutProps<T> extends LayoutProps{
@@ -247,7 +248,7 @@ interface RootLayoutProps<T> extends LayoutProps{
  * @example
  * ```
  * import { Container } from '@adminui-dev/antd-layout';
- * export default function(){ 
+ * export default function(){
  * return (
  *     <Container mode="panel">
  *        <div>

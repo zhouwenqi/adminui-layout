@@ -1,6 +1,6 @@
 {
   "name": "@adminui-dev/layout",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "adminui.dev's layout",
   "keywords": [
     "layout",
@@ -9,7 +9,7 @@
     "react-layout",
     "dashboard"
   ],
-  
+
   "license": "MIT",
   "author": "zhouwenqi",
   "type": "commonjs",
@@ -44,12 +44,12 @@
     "lint:fix": "eslint \"src/**/*.{ts,tsx}\" --fix",
     "prepublishOnly": "npm run build"
   },
-  "dependencies": {    
+  "dependencies": {
     "tslib": "^2.6.0"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "^25.0.0",
-    "@rollup/plugin-node-resolve": "^15.0.0",    
+    "@rollup/plugin-node-resolve": "^15.0.0",
     "@rollup/plugin-terser": "^0.4.4",
     "@rollup/plugin-typescript": "^11.0.0",
     "@types/commander": "^2.12.5",
