@@ -205,6 +205,7 @@ interface MenuData {
     path?:string,
     layout?:boolean,
     background?:boolean,
+    hideInMenu?:boolean,
     disabled?:boolean,
     extra?:React.ReactNode,
     originalPath?:string,
